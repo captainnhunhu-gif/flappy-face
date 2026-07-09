@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Flappy Face</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- The whole game renders into this canvas -->
+  <canvas id="stage"></canvas>
+
+  <!-- Hidden video element the face tracker + snapshot read from -->
+  <video id="cam" autoplay playsinline muted></video>
+
+  <!-- Name entry overlay (only visible on the NAME screen) -->
+  <div id="nameOverlay" class="overlay hidden">
+    <div class="name-card">
+      <h1>WHAT'S YOUR NAME?</h1>
+      <input id="nameInput" maxlength="14" autocomplete="off" spellcheck="false" placeholder="type + press enter" />
+      <p class="hint">press <b>ENTER</b> to start</p>
+    </div>
+  </div>
+
+  <!-- Loading / camera-permission splash -->
+  <div id="bootOverlay" class="overlay">
+    <div class="boot-card">
+      <div class="boot-spinner"></div>
+      <h1>Loading Flappy Face…</h1>
+      <p id="bootMsg">Starting camera + face tracking</p>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

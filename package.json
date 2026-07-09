@@ -1,0 +1,17 @@
+{
+  "name": "flappy-face",
+  "version": "1.0.0",
+  "description": "Webcam Flappy Bird for events: mouth open = flap, head tilt = steer, face-photo leaderboard.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^0.10.14"
+  },
+  "private": true
+}
